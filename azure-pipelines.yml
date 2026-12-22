@@ -21,9 +21,6 @@ stages:
         command: 'custom'
         workingDir: '$(Build.SourcesDirectory)'
         customCommand: 'run build'
-  - job: 'publish_artifacts'
-    displayName: publish artifact
-    steps:
     - task: PublishBuildArtifacts@1
       displayName: publish artifact
       inputs:
