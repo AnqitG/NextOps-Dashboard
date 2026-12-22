@@ -150,18 +150,18 @@ export const Sidebar: React.FC<SidebarProps> = ({
   // ==========================================
   if (isSidebarCollapsed) {
     return (
-      <aside className="w-14 bg-white border-r border-slate-200 flex flex-col justify-between items-center shrink-0 shadow-2xs h-full z-10 select-none py-2 transition-all duration-200">
+      <aside className="w-14 bg-slate-900 border-r border-slate-800 flex flex-col justify-between items-center shrink-0 shadow-lg h-full z-10 select-none py-2 transition-all duration-200">
         {/* Expand Trigger Button */}
         <div className="flex flex-col items-center gap-3 w-full px-2">
           <button
             onClick={() => setIsSidebarCollapsed(false)}
-            className="p-2 rounded-xl bg-sky-50 hover:bg-sky-100 text-sky-700 border border-sky-200 shadow-2xs transition-all cursor-pointer group"
+            className="p-2 rounded-xl bg-sky-500/15 hover:bg-sky-500/25 text-sky-400 border border-sky-500/30 shadow-2xs transition-all cursor-pointer group"
             title="Expand Plant Systems Explorer (Show all 12 nodes)"
           >
             <PanelLeftOpen className="w-4 h-4 group-hover:scale-110 transition-transform" />
           </button>
           
-          <div className="w-6 h-px bg-slate-200 my-0.5" />
+          <div className="w-6 h-px bg-slate-800 my-0.5" />
 
           {/* Subsystems Icon Stack */}
           <div className="flex flex-col gap-2 w-full items-center">
@@ -181,12 +181,12 @@ export const Sidebar: React.FC<SidebarProps> = ({
                   className={`p-2.5 rounded-xl relative transition-all cursor-pointer group ${
                     hasSelected
                       ? 'bg-sky-500 text-white shadow-2xs'
-                      : 'hover:bg-slate-100 text-slate-600'
+                      : 'hover:bg-slate-800 text-slate-400 hover:text-slate-200'
                   }`}
                   title={`${group.name} - Click to expand`}
                 >
                   <FirstIcon className="w-4 h-4" />
-                  <span className="absolute top-1 right-1 w-1.5 h-1.5 rounded-full bg-emerald-500 ring-1 ring-white animate-pulse" />
+                  <span className="absolute top-1 right-1 w-1.5 h-1.5 rounded-full bg-emerald-400 ring-1 ring-slate-900 animate-pulse" />
                 </button>
               );
             })}
@@ -194,7 +194,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
         </div>
 
         {/* Footer Synchronized Icon */}
-        <div className="p-2 text-emerald-600" title="SCADA Synced 99.8%">
+        <div className="p-2 text-emerald-400" title="SCADA Synced 99.8%">
           <Activity className="w-4 h-4 animate-pulse" />
         </div>
       </aside>
@@ -205,14 +205,14 @@ export const Sidebar: React.FC<SidebarProps> = ({
   // EXPANDED PLANT SYSTEMS EXPLORER (w-72 lg:w-80)
   // ==========================================
   return (
-    <aside className="w-72 lg:w-80 bg-white border-r border-slate-200 flex flex-col justify-between shrink-0 shadow-2xs h-full z-10 select-none overflow-hidden transition-all duration-200">
+    <aside className="w-72 lg:w-80 bg-slate-900 border-r border-slate-800 flex flex-col justify-between shrink-0 shadow-lg h-full z-10 select-none overflow-hidden transition-all duration-200">
       
       {/* Header & Quick Search Bar */}
-      <div className="px-3 py-2 border-b border-slate-200 bg-slate-50/90 flex flex-col gap-1.5 shrink-0">
+      <div className="px-3 py-2 border-b border-slate-800 bg-slate-900/95 flex flex-col gap-1.5 shrink-0">
         <div className="flex items-center justify-between">
           <div className="flex items-center gap-1.5">
-            <LayersIcon className="w-3.5 h-3.5 text-sky-600" />
-            <span className="text-[11px] font-black text-slate-900 tracking-tight uppercase font-mono">
+            <LayersIcon className="w-3.5 h-3.5 text-sky-400" />
+            <span className="text-[11px] font-black text-slate-100 tracking-tight uppercase font-mono">
               Plant Systems Explorer
             </span>
           </div>
@@ -220,7 +220,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
             {selectedComponentId && (
               <button
                 onClick={() => onSelectComponent && onSelectComponent('')}
-                className="text-[9px] font-mono text-amber-700 bg-amber-50 hover:bg-amber-100 px-1.5 py-0.5 rounded border border-amber-200 transition-colors cursor-pointer flex items-center gap-1"
+                className="text-[9px] font-mono text-amber-300 bg-amber-500/15 hover:bg-amber-500/25 px-1.5 py-0.5 rounded border border-amber-500/30 transition-colors cursor-pointer flex items-center gap-1"
                 title="Deselect device (return to plant overview)"
               >
                 <X className="w-2.5 h-2.5" />
@@ -229,18 +229,18 @@ export const Sidebar: React.FC<SidebarProps> = ({
             )}
             <button
               onClick={toggleAll}
-              className="text-[9px] font-mono text-slate-500 hover:text-sky-700 bg-white hover:bg-slate-100 px-1.5 py-0.5 rounded border border-slate-200 transition-colors cursor-pointer"
+              className="text-[9px] font-mono text-slate-400 hover:text-sky-300 bg-slate-800 hover:bg-slate-700 px-1.5 py-0.5 rounded border border-slate-700 transition-colors cursor-pointer whitespace-nowrap shrink-0"
               title="Expand or Collapse All"
             >
               Toggle
             </button>
-            <span className="text-[9.5px] font-mono font-bold text-sky-700 bg-sky-50 px-1.5 py-0.5 rounded-full border border-sky-200">
+            <span className="text-[9.5px] font-mono font-bold text-sky-300 bg-sky-500/15 px-1.5 py-0.5 rounded-full border border-sky-500/30 whitespace-nowrap shrink-0">
               {totalVisibleNodes} Nodes
             </span>
             {/* Collapse Sidebar Button */}
             <button
               onClick={() => setIsSidebarCollapsed(true)}
-              className="p-1 rounded-md text-slate-400 hover:text-slate-700 hover:bg-slate-100 transition-colors cursor-pointer ml-0.5"
+              className="p-1 rounded-md text-slate-400 hover:text-slate-100 hover:bg-slate-800 transition-colors cursor-pointer ml-0.5"
               title="Collapse sidebar to icon rail"
             >
               <PanelLeftClose className="w-3.5 h-3.5" />
@@ -250,18 +250,18 @@ export const Sidebar: React.FC<SidebarProps> = ({
 
         {/* Real-time SCADA Tag / Node Search Input */}
         <div className="relative flex items-center">
-          <Search className="w-3 h-3 text-slate-400 absolute left-2 pointer-events-none" />
+          <Search className="w-3 h-3 text-slate-500 absolute left-2 pointer-events-none" />
           <input
             type="text"
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
             placeholder="Search tags, KKS, subsystems..."
-            className="w-full pl-6.5 pr-6 py-1 bg-white border border-slate-200/90 rounded-md text-[10.5px] font-mono text-slate-800 placeholder-slate-400 focus:outline-none focus:border-sky-500 focus:ring-1 focus:ring-sky-500/20 transition-all"
+            className="w-full pl-6.5 pr-6 py-1 bg-slate-950 border border-slate-700/90 rounded-md text-[10.5px] font-mono text-slate-100 placeholder-slate-500 focus:outline-none focus:border-sky-500 focus:ring-1 focus:ring-sky-500/30 transition-all"
           />
           {searchQuery && (
             <button
               onClick={() => setSearchQuery('')}
-              className="absolute right-1.5 text-slate-400 hover:text-slate-600 p-0.5 cursor-pointer"
+              className="absolute right-1.5 text-slate-500 hover:text-slate-300 p-0.5 cursor-pointer"
             >
               <X className="w-3 h-3" />
             </button>
@@ -278,16 +278,16 @@ export const Sidebar: React.FC<SidebarProps> = ({
               {/* Group Header */}
               <button
                 onClick={() => toggleGroup(group.name)}
-                className="w-full flex items-center justify-between px-2 py-1 text-[10px] font-bold text-slate-500 uppercase tracking-wider font-mono hover:text-slate-800 transition-colors cursor-pointer"
+                className="w-full flex items-center justify-between px-2 py-1 text-[10px] font-bold text-slate-400 uppercase tracking-wider font-mono hover:text-slate-200 transition-colors cursor-pointer"
               >
                 <span className="flex items-center gap-1.5">
-                  <span className="w-1.5 h-1.5 rounded-full bg-sky-500/80" />
+                  <span className="w-1.5 h-1.5 rounded-full bg-sky-400/80" />
                   {group.name}
                 </span>
                 {isCollapsed ? (
-                  <ChevronRight className="w-3 h-3 text-slate-400" />
+                  <ChevronRight className="w-3 h-3 text-slate-500" />
                 ) : (
-                  <ChevronDown className="w-3 h-3 text-slate-400" />
+                  <ChevronDown className="w-3 h-3 text-slate-500" />
                 )}
               </button>
 
@@ -311,31 +311,31 @@ export const Sidebar: React.FC<SidebarProps> = ({
                         }}
                         className={`w-full flex items-center justify-between px-2 py-1.5 rounded-lg text-left transition-all cursor-pointer group ${
                           isSelected
-                            ? 'bg-sky-500 text-white shadow-2xs font-semibold'
-                            : 'hover:bg-slate-100/90 text-slate-700'
+                            ? 'bg-sky-600 text-white shadow-2xs font-semibold'
+                            : 'hover:bg-slate-800/80 text-slate-300'
                         }`}
                       >
                         <div className="flex items-center gap-2 min-w-0">
                           <span className={`p-1 rounded-md shrink-0 relative ${
                             isSelected 
                               ? 'bg-white/20 text-white' 
-                              : 'bg-slate-100 text-slate-600 group-hover:bg-sky-100 group-hover:text-sky-700'
+                              : 'bg-slate-800 text-slate-400 group-hover:bg-sky-500/20 group-hover:text-sky-300'
                           }`}>
                             <Icon className="w-3 h-3" />
                             {/* Live Status LED Dot */}
-                            <span className="absolute -top-0.5 -right-0.5 w-1.5 h-1.5 rounded-full bg-emerald-500 ring-1 ring-white animate-pulse" />
+                            <span className="absolute -top-0.5 -right-0.5 w-1.5 h-1.5 rounded-full bg-emerald-400 ring-1 ring-slate-900 animate-pulse" />
                           </span>
                           <div className="min-w-0 leading-tight">
                             <div className="flex items-center gap-1.5">
                               <span className={`text-[11px] font-bold block truncate ${
-                                isSelected ? 'text-white' : 'text-slate-900 group-hover:text-sky-700'
+                                isSelected ? 'text-white' : 'text-slate-100 group-hover:text-sky-300'
                               }`}>
                                 {item.label}
                               </span>
                               <span className={`text-[8.5px] font-mono px-1 py-0.2 rounded ${
                                 isSelected
                                   ? 'bg-white/20 text-sky-100'
-                                  : 'bg-slate-100 text-slate-500 group-hover:text-sky-700'
+                                  : 'bg-slate-800 text-slate-400 group-hover:text-sky-300'
                               }`}>
                                 {item.kksTag}
                               </span>
@@ -353,7 +353,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
                           <span className={`text-[10px] font-mono font-bold px-1.5 py-0.5 rounded block whitespace-nowrap ${
                             isSelected
                               ? 'bg-white/25 text-white border border-white/30'
-                              : 'bg-slate-50 text-slate-800 border border-slate-200 group-hover:border-sky-300'
+                              : 'bg-slate-950/80 text-slate-200 border border-slate-700/80 group-hover:border-sky-500/50'
                           }`}>
                             {liveVal}
                           </span>
@@ -369,22 +369,22 @@ export const Sidebar: React.FC<SidebarProps> = ({
       </div>
 
       {/* Footer System Status */}
-      <div className="px-3 py-2 border-t border-slate-200 bg-slate-50/90 flex items-center justify-between text-[10px] text-slate-500 shrink-0">
+      <div className="px-3 py-2 border-t border-slate-800 bg-slate-900/95 flex items-center justify-between text-[10px] text-slate-400 shrink-0">
         <a 
-          href="https://devopsinsiders.com" 
+          href="https://github.com/AnqitG" 
           target="_blank" 
           rel="noopener noreferrer"
-          className="flex items-center gap-1 hover:text-sky-600 transition-colors cursor-pointer group"
-          title="Visit DevOps Insiders (devopsinsiders.com)"
+          className="flex items-center gap-1 hover:text-sky-400 transition-colors cursor-pointer group"
+          title="Anqit Gupta"
         >
           <span className="text-slate-400 font-sans flex items-center gap-1">
-            Made with <span className="text-red-500 text-[11px] leading-none animate-pulse">❤️</span> at
+            Made with <span className="text-red-500 text-[11px] leading-none animate-pulse">❤️</span> by
           </span>
-          <span className="font-bold text-slate-800 group-hover:text-sky-600 underline-offset-2 hover:underline transition-colors">
-            DevOps Insiders
+          <span className="font-bold text-slate-100 group-hover:text-sky-400 underline-offset-2 hover:underline transition-colors">
+            Anqit Gupta
           </span>
         </a>
-        <span className="flex items-center gap-1 text-emerald-600 font-bold">
+        <span className="flex items-center gap-1 text-emerald-400 font-bold">
           <Activity className="w-3 h-3 animate-pulse" />
           Synchronized
         </span>

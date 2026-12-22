@@ -1242,7 +1242,7 @@ export const InteractivePlantSchematic: React.FC<InteractivePlantSchematicProps>
   };
 
   return (
-    <div className="h-full w-full flex flex-row items-stretch relative select-none overflow-hidden bg-slate-50/40">
+    <div className="h-full w-full flex flex-row items-stretch relative select-none overflow-hidden bg-slate-950">
       
       {/* ======================================================== */}
       {/* CENTERPIECE DIGITAL TWIN CANVAS                          */}
@@ -1252,17 +1252,17 @@ export const InteractivePlantSchematic: React.FC<InteractivePlantSchematicProps>
         
         {/* Top SCADA Cycle Filter Tabs */}
         <div className="flex items-center justify-between gap-2 px-2 py-1 shrink-0 z-10">
-          <div className="flex items-center gap-1.5 bg-white/90 backdrop-blur-xs p-1 rounded-xl border border-slate-200/90 shadow-2xs">
+          <div className="flex items-center gap-1.5 bg-slate-900/90 backdrop-blur-xs p-1 rounded-xl border border-slate-800 shadow-lg">
             <span className="flex items-center gap-1 text-[10px] font-mono font-bold text-slate-400 uppercase px-2 whitespace-nowrap">
-              <Filter className="w-3 h-3 text-sky-600" />
+              <Filter className="w-3 h-3 text-sky-400" />
               Cycle:
             </span>
             <button
               onClick={() => setActiveCycle('ALL')}
               className={`px-2.5 py-0.5 rounded-lg text-[10.5px] font-mono font-bold transition-all cursor-pointer whitespace-nowrap ${
                 activeCycle === 'ALL'
-                  ? 'bg-sky-500 text-white shadow-2xs'
-                  : 'text-slate-600 hover:bg-slate-100'
+                  ? 'bg-sky-600 text-white shadow-2xs'
+                  : 'text-slate-300 hover:bg-slate-800'
               }`}
             >
               All Systems
@@ -1271,8 +1271,8 @@ export const InteractivePlantSchematic: React.FC<InteractivePlantSchematicProps>
               onClick={() => setActiveCycle('STEAM_LOOP')}
               className={`px-2.5 py-0.5 rounded-lg text-[10.5px] font-mono font-bold transition-all cursor-pointer whitespace-nowrap ${
                 activeCycle === 'STEAM_LOOP'
-                  ? 'bg-sky-500 text-white shadow-2xs'
-                  : 'text-slate-600 hover:bg-slate-100'
+                  ? 'bg-sky-600 text-white shadow-2xs'
+                  : 'text-slate-300 hover:bg-slate-800'
               }`}
             >
               Rankine Steam Loop
@@ -1281,8 +1281,8 @@ export const InteractivePlantSchematic: React.FC<InteractivePlantSchematicProps>
               onClick={() => setActiveCycle('TURBO_TRAIN')}
               className={`px-2.5 py-0.5 rounded-lg text-[10.5px] font-mono font-bold transition-all cursor-pointer whitespace-nowrap ${
                 activeCycle === 'TURBO_TRAIN'
-                  ? 'bg-sky-500 text-white shadow-2xs'
-                  : 'text-slate-600 hover:bg-slate-100'
+                  ? 'bg-sky-600 text-white shadow-2xs'
+                  : 'text-slate-300 hover:bg-slate-800'
               }`}
             >
               Turbogenerator
@@ -1291,8 +1291,8 @@ export const InteractivePlantSchematic: React.FC<InteractivePlantSchematicProps>
               onClick={() => setActiveCycle('COOLING_LOOP')}
               className={`px-2.5 py-0.5 rounded-lg text-[10.5px] font-mono font-bold transition-all cursor-pointer whitespace-nowrap ${
                 activeCycle === 'COOLING_LOOP'
-                  ? 'bg-sky-500 text-white shadow-2xs'
-                  : 'text-slate-600 hover:bg-slate-100'
+                  ? 'bg-sky-600 text-white shadow-2xs'
+                  : 'text-slate-300 hover:bg-slate-800'
               }`}
             >
               Cooling & Water
@@ -1301,8 +1301,8 @@ export const InteractivePlantSchematic: React.FC<InteractivePlantSchematicProps>
               onClick={() => setActiveCycle('GRID_YARD')}
               className={`px-2.5 py-0.5 rounded-lg text-[10.5px] font-mono font-bold transition-all cursor-pointer whitespace-nowrap ${
                 activeCycle === 'GRID_YARD'
-                  ? 'bg-sky-500 text-white shadow-2xs'
-                  : 'text-slate-600 hover:bg-slate-100'
+                  ? 'bg-sky-600 text-white shadow-2xs'
+                  : 'text-slate-300 hover:bg-slate-800'
               }`}
             >
               Substation Grid
@@ -1311,7 +1311,7 @@ export const InteractivePlantSchematic: React.FC<InteractivePlantSchematicProps>
 
           {/* Flow Speed & Status Controls */}
           <div className="flex items-center gap-2">
-            <div className="flex items-center gap-1 bg-white/90 backdrop-blur-xs px-2 py-0.5 rounded-xl border border-slate-200/90 text-[10px] font-mono shadow-2xs">
+            <div className="flex items-center gap-1 bg-slate-900/90 backdrop-blur-xs px-2 py-0.5 rounded-xl border border-slate-800 text-[10px] font-mono shadow-lg">
               <span className="text-slate-400 font-bold text-[9px] uppercase whitespace-nowrap">Flow:</span>
               {([0.5, 1, 1.5, 2, 0] as const).map(sp => (
                 <button
@@ -1319,8 +1319,8 @@ export const InteractivePlantSchematic: React.FC<InteractivePlantSchematicProps>
                   onClick={() => setFlowSpeed(sp)}
                   className={`px-1.5 py-0.5 rounded font-bold cursor-pointer transition-colors whitespace-nowrap ${
                     flowSpeed === sp
-                      ? 'bg-sky-500 text-white shadow-2xs'
-                      : 'text-slate-600 hover:bg-slate-100'
+                      ? 'bg-sky-600 text-white shadow-2xs'
+                      : 'text-slate-300 hover:bg-slate-800'
                   }`}
                   title={sp === 0 ? 'Pause flow animation' : `${sp}x speed`}
                 >
@@ -1329,8 +1329,8 @@ export const InteractivePlantSchematic: React.FC<InteractivePlantSchematicProps>
               ))}
             </div>
 
-            <div className="hidden lg:flex items-center gap-2 text-[10px] font-mono text-slate-500 bg-white/80 px-2.5 py-1 rounded-xl border border-slate-200 shadow-2xs whitespace-nowrap">
-              <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
+            <div className="hidden lg:flex items-center gap-2 text-[10px] font-mono text-slate-300 bg-slate-900/90 px-2.5 py-1 rounded-xl border border-slate-800 shadow-lg whitespace-nowrap">
+              <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
               Unit 1 &bull; 660 MW Supercritical SCADA Active
             </div>
           </div>
@@ -1561,7 +1561,7 @@ export const InteractivePlantSchematic: React.FC<InteractivePlantSchematicProps>
                 <animate attributeName="stroke-dashoffset" from="0" to="-28" dur={animDur(0.8)} repeatCount="indefinite" />
               </line>
 
-              <text x="140" y="125" fill="#0f172a" fontSize="16" fontWeight="bold" fontFamily="sans-serif">
+              <text x="140" y="125" fill="#f1f5f9" fontSize="16" fontWeight="bold" fontFamily="sans-serif">
                 Coal
               </text>
 
@@ -1612,7 +1612,7 @@ export const InteractivePlantSchematic: React.FC<InteractivePlantSchematicProps>
                 </circle>
               </g>
 
-              <text x="320" y="42" fill="#0f172a" fontSize="16" fontWeight="bold" fontFamily="sans-serif">
+              <text x="320" y="42" fill="#f1f5f9" fontSize="16" fontWeight="bold" fontFamily="sans-serif">
                 Chimney
               </text>
 
@@ -1695,7 +1695,7 @@ export const InteractivePlantSchematic: React.FC<InteractivePlantSchematicProps>
 
                 <rect x="607" y="155" width="20" height="85" fill="#0284c7" stroke="#0369a1" strokeWidth="1.5" rx="3" />
 
-                <text x="495" y="52" fill="#0f172a" fontSize="16" fontWeight="bold" fontFamily="sans-serif">
+                <text x="495" y="52" fill="#f1f5f9" fontSize="16" fontWeight="bold" fontFamily="sans-serif">
                   Boiler (furnace)
                 </text>
 
@@ -1735,7 +1735,7 @@ export const InteractivePlantSchematic: React.FC<InteractivePlantSchematicProps>
 
               <ellipse cx="735" cy="192" rx="10" ry="6" fill="#38bdf8" opacity="0.85" />
 
-              <text x="675" y="52" fill="#0f172a" fontSize="16" fontWeight="bold" fontFamily="sans-serif">
+              <text x="675" y="52" fill="#f1f5f9" fontSize="16" fontWeight="bold" fontFamily="sans-serif">
                 Steam Header
               </text>
 
@@ -1791,7 +1791,7 @@ export const InteractivePlantSchematic: React.FC<InteractivePlantSchematicProps>
               </g>
 
               {/* Clean Callout: Turbine */}
-              <text x="670" y="140" fill="#0f172a" fontSize="15" fontWeight="bold" fontFamily="sans-serif">
+              <text x="670" y="140" fill="#f1f5f9" fontSize="15" fontWeight="bold" fontFamily="sans-serif">
                 Steam Turbine
               </text>
 
@@ -1863,7 +1863,7 @@ export const InteractivePlantSchematic: React.FC<InteractivePlantSchematicProps>
               </circle>
 
               {/* Clean Callout: Generator */}
-              <text x="835" y="98" fill="#0f172a" fontSize="15" fontWeight="bold" fontFamily="sans-serif">
+              <text x="835" y="98" fill="#f1f5f9" fontSize="15" fontWeight="bold" fontFamily="sans-serif">
                 Generator
               </text>
 
@@ -1906,7 +1906,7 @@ export const InteractivePlantSchematic: React.FC<InteractivePlantSchematicProps>
               <polygon points="915,240 925,220 935,240" fill="#64748b" stroke="#334155" strokeWidth="1.5" />
               <polygon points="950,240 960,220 970,240" fill="#64748b" stroke="#334155" strokeWidth="1.5" />
 
-              <text x="915" y="155" fill="#0f172a" fontSize="15" fontWeight="bold" fontFamily="sans-serif">
+              <text x="915" y="155" fill="#f1f5f9" fontSize="15" fontWeight="bold" fontFamily="sans-serif">
                 Transformer
               </text>
 
@@ -1945,7 +1945,7 @@ export const InteractivePlantSchematic: React.FC<InteractivePlantSchematicProps>
               </line>
 
               {/* Clean Callout: Transmission Lines */}
-              <text x="1075" y="125" fill="#0f172a" fontSize="15" fontWeight="bold" fontFamily="sans-serif">
+              <text x="1075" y="125" fill="#f1f5f9" fontSize="15" fontWeight="bold" fontFamily="sans-serif">
                 Transmission Lines
               </text>
 
@@ -2032,7 +2032,7 @@ export const InteractivePlantSchematic: React.FC<InteractivePlantSchematicProps>
       {isDrawerOpen && (
         <aside
           style={{ width: `${drawerWidth}px` }}
-          className={`shrink-0 h-full bg-white border-l border-slate-200 shadow-xl z-20 flex flex-col overflow-hidden relative ${
+          className={`shrink-0 h-full bg-slate-900 border-l border-slate-800 shadow-2xl z-20 flex flex-col overflow-hidden relative ${
             isResizing ? 'select-none transition-none' : 'transition-[width] duration-75 animate-in slide-in-from-right'
           }`}
         >
@@ -2046,45 +2046,45 @@ export const InteractivePlantSchematic: React.FC<InteractivePlantSchematicProps>
             title="Drag left/right to resize detail inspector (Double-click to reset 420px)"
           >
             <div className={`w-1 h-12 rounded-full transition-colors ${
-              isResizing ? 'bg-sky-600 scale-y-110 shadow-sm' : 'bg-slate-300 group-hover:bg-sky-500'
+              isResizing ? 'bg-sky-500 scale-y-110 shadow-sm' : 'bg-slate-700 group-hover:bg-sky-400'
             }`} />
           </div>
           
           {/* Drawer Header */}
-          <div className="p-3.5 border-b border-slate-100 bg-slate-50/90 flex items-center justify-between gap-2 shrink-0">
+          <div className="p-3.5 border-b border-slate-800 bg-slate-900/95 flex items-center justify-between gap-2 shrink-0">
             <div className="flex items-center gap-2">
               <span className="p-2 rounded-xl bg-sky-600 text-white shadow-2xs">
                 <Activity className="w-4 h-4" />
               </span>
               <div>
-                <span className="text-[9.5px] font-mono uppercase font-bold text-sky-700 block tracking-wider">
+                <span className="text-[9.5px] font-mono uppercase font-bold text-sky-400 block tracking-wider">
                   {current.category}
                 </span>
-                <h3 className="text-sm font-black text-slate-900 leading-snug">
+                <h3 className="text-sm font-black text-slate-100 leading-snug">
                   {current.name}
                 </h3>
               </div>
             </div>
 
             <div className="flex items-center gap-1.5">
-              <span className="text-[8.5px] font-mono text-slate-400 bg-slate-100 px-1.5 py-0.5 rounded border border-slate-200 hidden sm:inline" title="Current panel width (Drag left handle to resize)">
+              <span className="text-[8.5px] font-mono text-slate-400 bg-slate-800 px-1.5 py-0.5 rounded border border-slate-700 hidden sm:inline" title="Current panel width (Drag left handle to resize)">
                 {drawerWidth}px
               </span>
               <button
                 onClick={handleExportShiftLog}
-                className="px-2 py-1 rounded-lg bg-white hover:bg-slate-100 text-sky-700 border border-slate-200 text-[9px] font-mono font-bold flex items-center gap-1 transition-colors cursor-pointer shadow-2xs"
+                className="px-2 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-sky-300 border border-slate-700 text-[9px] font-mono font-bold flex items-center gap-1 transition-colors cursor-pointer shadow-2xs"
                 title="Download CSV Shift Telemetry Report"
               >
-                <Download className="w-3 h-3 text-sky-600" />
+                <Download className="w-3 h-3 text-sky-400" />
                 <span>CSV</span>
               </button>
-              <span className="text-[9.5px] font-mono font-bold px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200">
+              <span className="text-[9.5px] font-mono font-bold px-2 py-0.5 rounded-full bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">
                 ● OPTIMAL
               </span>
               <button
                 id="close-inspector-btn"
                 onClick={handleCloseDrawer}
-                className="p-1.5 rounded-lg hover:bg-slate-200 text-slate-500 hover:text-slate-800 transition-colors cursor-pointer"
+                className="p-1.5 rounded-lg hover:bg-slate-800 text-slate-400 hover:text-slate-100 transition-colors cursor-pointer"
                 title="Close Inspector & Deselect Component"
                 aria-label="Close Inspector and Deselect Component"
               >
@@ -2105,7 +2105,7 @@ export const InteractivePlantSchematic: React.FC<InteractivePlantSchematicProps>
             </div>
 
             {/* 2. Primary KPI Hero Card (Accurate Engineering Metric) */}
-            <div className="p-3.5 rounded-xl bg-slate-900 text-white shadow-2xs flex items-center justify-between">
+            <div className="p-3.5 rounded-xl bg-slate-950 border border-slate-800 text-white shadow-2xs flex items-center justify-between">
               <div>
                 <span className="text-[9.5px] font-mono uppercase tracking-wider text-slate-400 block">
                   {current.mainLabel}
@@ -2117,41 +2117,41 @@ export const InteractivePlantSchematic: React.FC<InteractivePlantSchematicProps>
                   &bull; Operating within safe supercritical envelope
                 </span>
               </div>
-              <div className="p-2.5 rounded-xl bg-white/10 text-sky-300">
+              <div className="p-2.5 rounded-xl bg-sky-500/15 text-sky-400 border border-sky-500/20">
                 <Gauge className="w-5 h-5" />
               </div>
             </div>
 
             {/* 3. 6 High-Precision Telemetry Gauges */}
             <div>
-              <div className="flex items-center justify-between pb-1.5 border-b border-slate-100 mb-2">
-                <h4 className="text-[10.5px] font-bold text-slate-900 uppercase font-mono tracking-wider flex items-center gap-1.5">
-                  <Sliders className="w-3.5 h-3.5 text-sky-600" />
+              <div className="flex items-center justify-between pb-1.5 border-b border-slate-800 mb-2">
+                <h4 className="text-[10.5px] font-bold text-slate-100 uppercase font-mono tracking-wider flex items-center gap-1.5">
+                  <Sliders className="w-3.5 h-3.5 text-sky-400" />
                   Live Instrumentation Gauges
                 </h4>
-                <span className="text-[9px] font-mono text-emerald-600 font-bold bg-emerald-50 px-1.5 py-0.5 rounded border border-emerald-200">
+                <span className="text-[9px] font-mono text-emerald-300 font-bold bg-emerald-500/15 px-1.5 py-0.5 rounded border border-emerald-500/30">
                   6 SENSORS ACTIVE
                 </span>
               </div>
 
               <div className="grid grid-cols-2 gap-2">
                 {getLiveMetrics(current, liveMatch).map((m, idx) => (
-                  <div key={idx} className="p-2 rounded-lg bg-slate-50 border border-slate-200/80 hover:border-sky-300 transition-colors flex flex-col justify-between">
+                  <div key={idx} className="p-2 rounded-lg bg-slate-800/60 border border-slate-700/80 hover:border-sky-500/50 transition-colors flex flex-col justify-between">
                     <span className="text-[8.5px] font-mono uppercase text-slate-400 font-bold block truncate">
                       {m.label}
                     </span>
                     <div className="my-0.5 flex items-baseline gap-1">
-                      <span className="text-xs font-black font-mono text-slate-900">
+                      <span className="text-xs font-black font-mono text-slate-100">
                         {m.value}
                       </span>
                       {m.unit && (
-                        <span className="text-[8.5px] font-mono font-bold text-slate-500">
+                        <span className="text-[8.5px] font-mono font-bold text-slate-400">
                           {m.unit}
                         </span>
                       )}
                     </div>
                     {m.note && (
-                      <span className="text-[8.5px] text-emerald-600 font-semibold font-mono truncate block">
+                      <span className="text-[8.5px] text-emerald-400 font-semibold font-mono truncate block">
                         &bull; {m.note}
                       </span>
                     )}
@@ -2162,32 +2162,32 @@ export const InteractivePlantSchematic: React.FC<InteractivePlantSchematicProps>
 
             {/* 4. Real-Time Operational Stability Trend Curve */}
             <div>
-              <div className="flex items-center justify-between pb-1.5 border-b border-slate-100 mb-2">
+              <div className="flex items-center justify-between pb-1.5 border-b border-slate-800 mb-2">
                 <div className="flex items-center gap-1.5">
-                  <TrendingUp className="w-3.5 h-3.5 text-sky-600" />
-                  <h4 className="text-[10.5px] font-bold text-slate-900 uppercase font-mono tracking-wider">
+                  <TrendingUp className="w-3.5 h-3.5 text-sky-400" />
+                  <h4 className="text-[10.5px] font-bold text-slate-100 uppercase font-mono tracking-wider">
                     Operational Stability Curve
                   </h4>
                 </div>
-                <span className="text-[9px] font-mono font-bold text-sky-700 bg-sky-50 px-1.5 py-0.5 rounded border border-sky-200">
+                <span className="text-[9px] font-mono font-bold text-sky-300 bg-sky-500/15 px-1.5 py-0.5 rounded border border-sky-500/30">
                   LIVE STREAM
                 </span>
               </div>
 
-              <div className="h-28 w-full min-h-[110px] bg-slate-50/50 rounded-xl p-1.5 border border-slate-200/80">
+              <div className="h-28 w-full min-h-[110px] bg-slate-950/70 rounded-xl p-1.5 border border-slate-800">
                 <ResponsiveContainer width="100%" height={100} minWidth={0} minHeight={100}>
                   <LineChart data={trendPoints} margin={{ top: 6, right: 12, left: -6, bottom: 0 }}>
-                    <CartesianGrid strokeDasharray="3 3" stroke="#e2e8f0" vertical={false} />
+                    <CartesianGrid strokeDasharray="3 3" stroke="#1e293b" vertical={false} />
                     <XAxis 
                       dataKey="time" 
-                      stroke="#94a3b8" 
+                      stroke="#64748b" 
                       fontSize={8.5} 
                       tickLine={false} 
                       minTickGap={25}
                     />
                     <YAxis 
                       domain={yDomain} 
-                      stroke="#94a3b8" 
+                      stroke="#64748b" 
                       fontSize={8.5} 
                       tickLine={false} 
                       width={38}
@@ -2195,21 +2195,22 @@ export const InteractivePlantSchematic: React.FC<InteractivePlantSchematicProps>
                     />
                     <Tooltip
                       contentStyle={{
-                        backgroundColor: '#ffffff',
+                        backgroundColor: '#0f172a',
                         borderRadius: '6px',
-                        border: '1px solid #e2e8f0',
+                        border: '1px solid #334155',
+                        color: '#f1f5f9',
                         fontSize: '10px',
-                        boxShadow: '0 4px 6px -1px rgba(0,0,0,0.05)'
+                        boxShadow: '0 4px 6px -1px rgba(0,0,0,0.4)'
                       }}
                       formatter={(val: any) => [`${val} ${getMetricUnit(activeId)}`, 'Primary Telemetry']}
                     />
                     <Line
                       type="monotone"
                       dataKey="value"
-                      stroke="#0284c7"
+                      stroke="#38bdf8"
                       strokeWidth={2}
                       dot={false}
-                      activeDot={{ r: 4, fill: '#0284c7' }}
+                      activeDot={{ r: 4, fill: '#38bdf8' }}
                       isAnimationActive={false}
                     />
                   </LineChart>
@@ -2218,29 +2219,29 @@ export const InteractivePlantSchematic: React.FC<InteractivePlantSchematicProps>
             </div>
 
             {/* 5. Plant Physics & Cycle Function */}
-            <div className="p-2.5 rounded-xl bg-slate-50 border border-slate-200 space-y-1.5 text-xs">
-              <div className="flex items-center gap-1.5 font-bold text-slate-800 text-[10.5px]">
-                <Info className="w-3.5 h-3.5 text-sky-600" />
+            <div className="p-2.5 rounded-xl bg-slate-800/60 border border-slate-700/80 space-y-1.5 text-xs">
+              <div className="flex items-center gap-1.5 font-bold text-slate-100 text-[10.5px]">
+                <Info className="w-3.5 h-3.5 text-sky-400" />
                 <span>Thermodynamic Cycle Function:</span>
               </div>
-              <p className="text-slate-600 leading-relaxed text-[10.5px]">
+              <p className="text-slate-300 leading-relaxed text-[10.5px]">
                 {current.howItWorks}
               </p>
-              <div className="pt-1.5 border-t border-slate-200/70 text-[9.5px] font-mono text-slate-600">
-                <ShieldCheck className="w-3 h-3 text-emerald-600 inline mr-1" />
+              <div className="pt-1.5 border-t border-slate-700/80 text-[9.5px] font-mono text-slate-300">
+                <ShieldCheck className="w-3 h-3 text-emerald-400 inline mr-1" />
                 <strong>Trip Interlock:</strong> {current.safetyLimits}
               </div>
             </div>
 
             {/* 6. Operator Control & Setpoint Simulation Widget */}
-            <div className="p-3 rounded-xl bg-slate-50 border border-slate-200/90 space-y-2">
+            <div className="p-3 rounded-xl bg-slate-800/60 border border-slate-700/80 space-y-2">
               <div className="flex items-center justify-between">
-                <span className="text-[10px] font-bold font-mono text-slate-800 uppercase flex items-center gap-1.5">
-                  <SlidersHorizontal className="w-3.5 h-3.5 text-sky-600" />
+                <span className="text-[10px] font-bold font-mono text-slate-100 uppercase flex items-center gap-1.5">
+                  <SlidersHorizontal className="w-3.5 h-3.5 text-sky-400" />
                   Operator Control & Setpoint
                 </span>
                 {/* Mode selector */}
-                <div className="flex items-center gap-1 bg-white p-0.5 rounded-lg border border-slate-200 text-[9px] font-mono">
+                <div className="flex items-center gap-1 bg-slate-950 p-0.5 rounded-lg border border-slate-700 text-[9px] font-mono">
                   {(['AUTO', 'CASCADE', 'MANUAL'] as const).map(mode => (
                     <button
                       key={mode}
@@ -2248,7 +2249,7 @@ export const InteractivePlantSchematic: React.FC<InteractivePlantSchematicProps>
                       className={`px-1.5 py-0.5 rounded transition-all cursor-pointer font-bold ${
                         controlMode === mode
                           ? 'bg-sky-600 text-white shadow-2xs'
-                          : 'text-slate-600 hover:text-slate-900'
+                          : 'text-slate-400 hover:text-slate-100'
                       }`}
                     >
                       {mode}
@@ -2259,9 +2260,9 @@ export const InteractivePlantSchematic: React.FC<InteractivePlantSchematicProps>
 
               {/* Setpoint Slider */}
               <div className="space-y-1">
-                <div className="flex items-center justify-between text-[9.5px] font-mono text-slate-600">
+                <div className="flex items-center justify-between text-[9.5px] font-mono text-slate-300">
                   <span>Governor / Output Setpoint:</span>
-                  <span className="font-bold text-sky-700">{setpointPercent.toFixed(1)}%</span>
+                  <span className="font-bold text-sky-400">{setpointPercent.toFixed(1)}%</span>
                 </div>
                 <input
                   type="range"
@@ -2271,7 +2272,7 @@ export const InteractivePlantSchematic: React.FC<InteractivePlantSchematicProps>
                   value={setpointPercent}
                   disabled={controlMode !== 'MANUAL'}
                   onChange={(e) => setSetpointPercent(parseFloat(e.target.value))}
-                  className="w-full accent-sky-600 h-1.5 bg-slate-200 rounded-lg cursor-pointer disabled:opacity-50"
+                  className="w-full accent-sky-500 h-1.5 bg-slate-700 rounded-lg cursor-pointer disabled:opacity-50"
                 />
                 <div className="flex justify-between text-[8px] font-mono text-slate-400">
                   <span>50% Min Load</span>
@@ -2281,7 +2282,7 @@ export const InteractivePlantSchematic: React.FC<InteractivePlantSchematicProps>
               </div>
 
               {/* Emergency Trip Test Simulator */}
-              <div className="pt-2 border-t border-slate-200 flex items-center justify-between">
+              <div className="pt-2 border-t border-slate-700/80 flex items-center justify-between">
                 <button
                   onClick={() => {
                     setIsTripTestActive(!isTripTestActive);
@@ -2290,7 +2291,7 @@ export const InteractivePlantSchematic: React.FC<InteractivePlantSchematicProps>
                   className={`px-2 py-1 rounded-lg text-[9.5px] font-mono font-bold flex items-center gap-1.5 transition-all cursor-pointer ${
                     isTripTestActive
                       ? 'bg-amber-500 text-white animate-pulse'
-                      : 'bg-slate-200 hover:bg-slate-300 text-slate-700'
+                      : 'bg-slate-700 hover:bg-slate-600 text-slate-200'
                   }`}
                 >
                   <AlertTriangle className="w-3 h-3" />
@@ -2302,7 +2303,7 @@ export const InteractivePlantSchematic: React.FC<InteractivePlantSchematicProps>
                     onClick={() => setIsAlarmAcknowledged(true)}
                     className={`px-2 py-1 rounded-lg text-[9px] font-mono font-bold transition-all cursor-pointer ${
                       isAlarmAcknowledged
-                        ? 'bg-emerald-100 text-emerald-700 border border-emerald-300'
+                        ? 'bg-emerald-500/20 text-emerald-300 border border-emerald-500/40'
                         : 'bg-red-500 hover:bg-red-600 text-white animate-bounce'
                     }`}
                   >
@@ -2314,8 +2315,8 @@ export const InteractivePlantSchematic: React.FC<InteractivePlantSchematicProps>
               {isTripTestActive && (
                 <div className={`p-2 rounded-lg text-[9px] font-mono border transition-all ${
                   isAlarmAcknowledged
-                    ? 'bg-amber-50 text-amber-800 border-amber-200'
-                    : 'bg-red-50 text-red-700 border-red-200'
+                    ? 'bg-amber-500/15 text-amber-300 border-amber-500/30'
+                    : 'bg-red-500/15 text-red-300 border-red-500/30'
                 }`}>
                   ⚠️ <strong>INTERLOCK TRIP ACTIVE:</strong> {current.safetyLimits}
                 </div>
@@ -2325,12 +2326,12 @@ export const InteractivePlantSchematic: React.FC<InteractivePlantSchematicProps>
           </div>
 
           {/* Drawer Footer Status */}
-          <div className="p-2.5 border-t border-slate-100 bg-slate-50 flex items-center justify-between text-[9.5px] font-mono text-slate-500 shrink-0">
+          <div className="p-2.5 border-t border-slate-800 bg-slate-900/95 flex items-center justify-between text-[9.5px] font-mono text-slate-400 shrink-0">
             <span className="flex items-center gap-1">
-              <CheckCircle2 className="w-3 h-3 text-emerald-600" />
+              <CheckCircle2 className="w-3 h-3 text-emerald-400" />
               SCADA Instrumentation Synced
             </span>
-            <span className="text-sky-700 font-bold">
+            <span className="text-sky-400 font-bold">
               Health Score: 99.8%
             </span>
           </div>

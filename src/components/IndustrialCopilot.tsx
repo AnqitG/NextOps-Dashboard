@@ -70,12 +70,12 @@ export const FONT_SETTINGS: Record<FontSizeTier, {
     label: 'SM',
     pct: '85%',
     containerClass: 'text-[11px]',
-    markdownH1: 'text-xs font-black uppercase tracking-wider text-slate-900 border-b border-slate-200 pb-1 mb-1.5 mt-1',
-    markdownH2: 'text-[11.5px] font-black uppercase tracking-wider text-slate-900 border-b border-slate-200 pb-1 mb-1.5 mt-1',
-    markdownH3: 'text-[11px] font-bold text-slate-900 border-b border-slate-200/80 pb-0.5 mb-1 mt-1 flex items-center gap-1.5',
-    markdownP: 'text-[11px] leading-relaxed text-slate-700 mb-1.5 last:mb-0',
-    markdownLi: 'text-[11px] leading-relaxed text-slate-700',
-    markdownCode: 'bg-slate-100 text-sky-800 font-mono text-[10px] px-1 py-0.5 rounded border border-slate-200 font-medium',
+    markdownH1: 'text-xs font-black uppercase tracking-wider text-slate-100 border-b border-slate-700 pb-1 mb-1.5 mt-1',
+    markdownH2: 'text-[11.5px] font-black uppercase tracking-wider text-slate-100 border-b border-slate-700 pb-1 mb-1.5 mt-1',
+    markdownH3: 'text-[11px] font-bold text-slate-100 border-b border-slate-700/80 pb-0.5 mb-1 mt-1 flex items-center gap-1.5',
+    markdownP: 'text-[11px] leading-relaxed text-slate-300 mb-1.5 last:mb-0',
+    markdownLi: 'text-[11px] leading-relaxed text-slate-300',
+    markdownCode: 'bg-slate-800 text-sky-300 font-mono text-[10px] px-1 py-0.5 rounded border border-slate-700 font-medium',
     markdownBadge: 'text-[10px]',
     tableTh: 'text-[10px] px-2.5 py-1.5',
     tableTd: 'text-[10.5px] px-2.5 py-1.5',
@@ -87,12 +87,12 @@ export const FONT_SETTINGS: Record<FontSizeTier, {
     label: 'MD',
     pct: '100%',
     containerClass: 'text-xs',
-    markdownH1: 'text-xs font-black uppercase tracking-wider text-slate-900 border-b border-slate-200 pb-1 mb-2 mt-1',
-    markdownH2: 'text-xs font-black uppercase tracking-wider text-slate-900 border-b border-slate-200 pb-1 mb-2 mt-1',
-    markdownH3: 'text-xs font-bold text-slate-900 border-b border-slate-200/80 pb-1 mb-2 mt-1 flex items-center gap-1.5',
-    markdownP: 'text-xs leading-relaxed text-slate-700 mb-2 last:mb-0',
-    markdownLi: 'text-xs leading-relaxed text-slate-700',
-    markdownCode: 'bg-slate-100 text-sky-800 font-mono text-[11px] px-1.5 py-0.5 rounded border border-slate-200 font-medium',
+    markdownH1: 'text-xs font-black uppercase tracking-wider text-slate-100 border-b border-slate-700 pb-1 mb-2 mt-1',
+    markdownH2: 'text-xs font-black uppercase tracking-wider text-slate-100 border-b border-slate-700 pb-1 mb-2 mt-1',
+    markdownH3: 'text-xs font-bold text-slate-100 border-b border-slate-700/80 pb-1 mb-2 mt-1 flex items-center gap-1.5',
+    markdownP: 'text-xs leading-relaxed text-slate-300 mb-2 last:mb-0',
+    markdownLi: 'text-xs leading-relaxed text-slate-300',
+    markdownCode: 'bg-slate-800 text-sky-300 font-mono text-[11px] px-1.5 py-0.5 rounded border border-slate-700 font-medium',
     markdownBadge: 'text-[11px]',
     tableTh: 'text-[11px] px-3 py-2',
     tableTd: 'text-xs px-3 py-2',
@@ -104,12 +104,12 @@ export const FONT_SETTINGS: Record<FontSizeTier, {
     label: 'LG',
     pct: '115%',
     containerClass: 'text-sm',
-    markdownH1: 'text-sm font-black uppercase tracking-wider text-slate-900 border-b border-slate-200 pb-1 mb-2 mt-1',
-    markdownH2: 'text-sm font-black uppercase tracking-wider text-slate-900 border-b border-slate-200 pb-1 mb-2 mt-1',
-    markdownH3: 'text-sm font-bold text-slate-900 border-b border-slate-200/80 pb-1 mb-2 mt-1 flex items-center gap-1.5',
-    markdownP: 'text-sm leading-relaxed text-slate-700 mb-2.5 last:mb-0',
-    markdownLi: 'text-sm leading-relaxed text-slate-700',
-    markdownCode: 'bg-slate-100 text-sky-800 font-mono text-xs px-1.5 py-0.5 rounded border border-slate-200 font-medium',
+    markdownH1: 'text-sm font-black uppercase tracking-wider text-slate-100 border-b border-slate-700 pb-1 mb-2 mt-1',
+    markdownH2: 'text-sm font-black uppercase tracking-wider text-slate-100 border-b border-slate-700 pb-1 mb-2 mt-1',
+    markdownH3: 'text-sm font-bold text-slate-100 border-b border-slate-700/80 pb-1 mb-2 mt-1 flex items-center gap-1.5',
+    markdownP: 'text-sm leading-relaxed text-slate-300 mb-2.5 last:mb-0',
+    markdownLi: 'text-sm leading-relaxed text-slate-300',
+    markdownCode: 'bg-slate-800 text-sky-300 font-mono text-xs px-1.5 py-0.5 rounded border border-slate-700 font-medium',
     markdownBadge: 'text-xs',
     tableTh: 'text-xs px-3.5 py-2.5',
     tableTd: 'text-sm px-3.5 py-2.5',
@@ -121,12 +121,12 @@ export const FONT_SETTINGS: Record<FontSizeTier, {
     label: 'XL',
     pct: '130%',
     containerClass: 'text-base',
-    markdownH1: 'text-base font-black uppercase tracking-wider text-slate-900 border-b border-slate-200 pb-1.5 mb-2.5 mt-1.5',
-    markdownH2: 'text-base font-black uppercase tracking-wider text-slate-900 border-b border-slate-200 pb-1.5 mb-2.5 mt-1.5',
-    markdownH3: 'text-base font-bold text-slate-900 border-b border-slate-200/80 pb-1 mb-2 mt-1 flex items-center gap-2',
-    markdownP: 'text-base leading-relaxed text-slate-700 mb-3 last:mb-0',
-    markdownLi: 'text-base leading-relaxed text-slate-700',
-    markdownCode: 'bg-slate-100 text-sky-800 font-mono text-sm px-2 py-0.5 rounded border border-slate-200 font-medium',
+    markdownH1: 'text-base font-black uppercase tracking-wider text-slate-100 border-b border-slate-700 pb-1.5 mb-2.5 mt-1.5',
+    markdownH2: 'text-base font-black uppercase tracking-wider text-slate-100 border-b border-slate-700 pb-1.5 mb-2.5 mt-1.5',
+    markdownH3: 'text-base font-bold text-slate-100 border-b border-slate-700/80 pb-1 mb-2 mt-1 flex items-center gap-2',
+    markdownP: 'text-base leading-relaxed text-slate-300 mb-3 last:mb-0',
+    markdownLi: 'text-base leading-relaxed text-slate-300',
+    markdownCode: 'bg-slate-800 text-sky-300 font-mono text-sm px-2 py-0.5 rounded border border-slate-700 font-medium',
     markdownBadge: 'text-sm',
     tableTh: 'text-sm px-4 py-3',
     tableTd: 'text-base px-4 py-3',
@@ -639,25 +639,25 @@ export const IndustrialCopilot: React.FC<IndustrialCopilotProps> = ({
       {isOpen && isMinimized && (
         <div 
           style={{ right: `${autoRight}px` }}
-          className="fixed bottom-5 z-40 flex items-center gap-3 px-4 py-2.5 rounded-xl bg-white text-slate-900 border border-slate-200 shadow-xl backdrop-blur-md transition-all duration-300 ease-out"
+          className="fixed bottom-5 z-40 flex items-center gap-3 px-4 py-2.5 rounded-xl bg-slate-900 text-slate-100 border border-slate-700 shadow-2xl backdrop-blur-md transition-all duration-300 ease-out"
         >
           <div className="flex items-center gap-2 cursor-pointer" onClick={() => setIsMinimized(false)}>
-            <div className="p-1 rounded bg-sky-100 text-sky-600">
+            <div className="p-1 rounded bg-sky-500/20 text-sky-400">
               <Bot className="w-4 h-4" />
             </div>
-            <span className="text-xs font-bold text-slate-800">Copilot Minimized</span>
-            <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
+            <span className="text-xs font-bold text-slate-100">Copilot Minimized</span>
+            <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
           </div>
-          <div className="flex items-center gap-1 border-l border-slate-200 pl-2">
+          <div className="flex items-center gap-1 border-l border-slate-700 pl-2">
             <button 
               onClick={() => setIsMinimized(false)}
-              className="p-1 hover:bg-slate-100 rounded text-slate-500 hover:text-slate-800"
+              className="p-1 hover:bg-slate-800 rounded text-slate-400 hover:text-slate-100"
             >
               <Maximize2 className="w-3.5 h-3.5" />
             </button>
             <button 
               onClick={() => setIsOpen(false)}
-              className="p-1 hover:bg-red-50 rounded text-slate-400 hover:text-red-600"
+              className="p-1 hover:bg-red-500/15 rounded text-slate-400 hover:text-red-400"
             >
               <X className="w-3.5 h-3.5" />
             </button>
@@ -677,7 +677,7 @@ export const IndustrialCopilot: React.FC<IndustrialCopilotProps> = ({
             width: `${isExpanded ? 720 : windowSize.width}px`,
             height: `${isExpanded ? 780 : windowSize.height}px`,
           }}
-          className={`fixed z-50 flex flex-col bg-white text-slate-900 rounded-2xl shadow-2xl border border-slate-200/90 backdrop-blur-2xl ring-1 ring-black/5 max-w-[calc(100vw-30px)] max-h-[calc(100vh-30px)] ${
+          className={`fixed z-50 flex flex-col bg-slate-900 text-slate-100 rounded-2xl shadow-2xl border border-slate-700/90 backdrop-blur-2xl ring-1 ring-black/30 max-w-[calc(100vw-30px)] max-h-[calc(100vh-30px)] ${
             !dragPos && !resizeDirection ? 'transition-[right] duration-300 ease-out' : ''
           }`}
         >
@@ -743,7 +743,7 @@ export const IndustrialCopilot: React.FC<IndustrialCopilotProps> = ({
           {/* Header - Draggable Area */}
           <div 
             onMouseDown={handleStartDrag}
-            className={`flex items-center justify-between px-4 py-3 border-b border-slate-150 bg-gradient-to-r from-slate-50 via-white to-sky-50/60 rounded-t-2xl select-none ${
+            className={`flex items-center justify-between px-4 py-3 border-b border-slate-800 bg-gradient-to-r from-slate-900 via-slate-900 to-sky-950/50 rounded-t-2xl select-none ${
               isDragging ? 'cursor-grabbing' : 'cursor-grab'
             }`}
             title="Drag by header to move anywhere on screen"
@@ -754,16 +754,16 @@ export const IndustrialCopilot: React.FC<IndustrialCopilotProps> = ({
               </div>
               <div>
                 <div className="flex items-center gap-1.5">
-                  <h3 className="text-xs font-black tracking-wide text-slate-900 font-sans uppercase flex items-center gap-1.5">
+                  <h3 className="text-xs font-black tracking-wide text-slate-100 font-sans uppercase flex items-center gap-1.5">
                     NextOps Copilot
-                    <GripHorizontal className="w-3.5 h-3.5 text-slate-400 group-hover:text-sky-600" />
+                    <GripHorizontal className="w-3.5 h-3.5 text-slate-500 group-hover:text-sky-400" />
                   </h3>
-                  <span className="px-1.5 py-0.5 rounded text-[9px] font-mono bg-sky-100 text-sky-700 border border-sky-200 font-bold">
+                  <span className="px-1.5 py-0.5 rounded text-[9px] font-mono bg-sky-500/15 text-sky-300 border border-sky-500/30 font-bold">
                     v2.0
                   </span>
                 </div>
-                <div className="flex items-center gap-1 text-[10.5px] text-emerald-600 font-mono font-medium">
-                  <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
+                <div className="flex items-center gap-1 text-[10.5px] text-emerald-400 font-mono font-medium">
+                  <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
                   LangChain ReAct Agent Active
                 </div>
               </div>
@@ -773,14 +773,14 @@ export const IndustrialCopilot: React.FC<IndustrialCopilotProps> = ({
             <div className="flex items-center gap-1">
               {/* Font Size Scaling Controls */}
               <div 
-                className="flex items-center bg-slate-100/90 rounded-lg p-0.5 border border-slate-200/90 mr-1 shadow-2xs" 
+                className="flex items-center bg-slate-800/90 rounded-lg p-0.5 border border-slate-700 mr-1 shadow-2xs" 
                 title={`Font Size: ${fontConfig.label} (${fontConfig.pct}) - Use A- / A+ to scale text`}
               >
                 <button
                   type="button"
                   onClick={() => cycleFontSize('down')}
                   disabled={fontSizeTier === 'sm'}
-                  className="px-1.5 py-0.5 text-[10.5px] font-bold text-slate-600 hover:text-sky-700 hover:bg-white rounded disabled:opacity-30 disabled:hover:bg-transparent transition-colors cursor-pointer"
+                  className="px-1.5 py-0.5 text-[10.5px] font-bold text-slate-300 hover:text-sky-300 hover:bg-slate-700 rounded disabled:opacity-30 disabled:hover:bg-transparent transition-colors cursor-pointer"
                   title="Decrease Copilot font size"
                 >
                   A-
@@ -788,7 +788,7 @@ export const IndustrialCopilot: React.FC<IndustrialCopilotProps> = ({
                 <button
                   type="button"
                   onClick={() => handleSetFontSize('md')}
-                  className="px-1.5 py-0.5 text-[9.5px] font-mono font-bold text-sky-700 bg-sky-50 hover:bg-white rounded border border-sky-200/60 transition-colors cursor-pointer flex items-center gap-0.5"
+                  className="px-1.5 py-0.5 text-[9.5px] font-mono font-bold text-sky-300 bg-sky-500/15 hover:bg-sky-500/25 rounded border border-sky-500/30 transition-colors cursor-pointer flex items-center gap-0.5"
                   title="Click to reset font size to default (MD 100%)"
                 >
                   <Type className="w-2.5 h-2.5" />
@@ -798,7 +798,7 @@ export const IndustrialCopilot: React.FC<IndustrialCopilotProps> = ({
                   type="button"
                   onClick={() => cycleFontSize('up')}
                   disabled={fontSizeTier === 'xl'}
-                  className="px-1.5 py-0.5 text-[10.5px] font-bold text-slate-600 hover:text-sky-700 hover:bg-white rounded disabled:opacity-30 disabled:hover:bg-transparent transition-colors cursor-pointer"
+                  className="px-1.5 py-0.5 text-[10.5px] font-bold text-slate-300 hover:text-sky-300 hover:bg-slate-700 rounded disabled:opacity-30 disabled:hover:bg-transparent transition-colors cursor-pointer"
                   title="Increase Copilot font size"
                 >
                   A+
@@ -808,37 +808,37 @@ export const IndustrialCopilot: React.FC<IndustrialCopilotProps> = ({
               {dragPos && (
                 <button 
                   onClick={() => setDragPos(null)}
-                  className="px-2 py-1 text-[9.5px] font-mono font-bold rounded-md bg-sky-50 hover:bg-sky-100 text-sky-700 border border-sky-200 flex items-center gap-1 transition-colors cursor-pointer mr-1"
+                  className="px-2 py-1 text-[9.5px] font-mono font-bold rounded-md bg-sky-500/15 hover:bg-sky-500/25 text-sky-300 border border-sky-500/30 flex items-center gap-1 transition-colors cursor-pointer mr-1"
                   title="Snap back to smart auto-docking position"
                 >
-                  <RotateCcw className="w-3 h-3 text-sky-600" />
+                  <RotateCcw className="w-3 h-3 text-sky-400" />
                   <span>Auto-Dock</span>
                 </button>
               )}
               <button 
                 onClick={() => setMessages([messages[0]])}
-                className="p-1.5 hover:bg-slate-100 rounded-lg text-slate-500 hover:text-slate-800 transition-colors cursor-pointer"
+                className="p-1.5 hover:bg-slate-800 rounded-lg text-slate-400 hover:text-slate-100 transition-colors cursor-pointer"
                 title="Clear Chat History"
               >
                 <RefreshCw className="w-3.5 h-3.5" />
               </button>
               <button 
                 onClick={() => setIsExpanded(!isExpanded)}
-                className="p-1.5 hover:bg-slate-100 rounded-lg text-slate-500 hover:text-slate-800 transition-colors hidden sm:block cursor-pointer"
+                className="p-1.5 hover:bg-slate-800 rounded-lg text-slate-400 hover:text-slate-100 transition-colors hidden sm:block cursor-pointer"
                 title={isExpanded ? "Collapse Width" : "Expand Width"}
               >
                 {isExpanded ? <Minimize2 className="w-3.5 h-3.5" /> : <Maximize2 className="w-3.5 h-3.5" />}
               </button>
               <button 
                 onClick={() => setIsMinimized(true)}
-                className="p-1.5 hover:bg-slate-100 rounded-lg text-slate-500 hover:text-slate-800 transition-colors cursor-pointer"
+                className="p-1.5 hover:bg-slate-800 rounded-lg text-slate-400 hover:text-slate-100 transition-colors cursor-pointer"
                 title="Minimize"
               >
                 <Minus className="w-3.5 h-3.5" />
               </button>
               <button 
                 onClick={() => setIsOpen(false)}
-                className="p-1.5 hover:bg-red-50 rounded-lg text-slate-400 hover:text-red-600 transition-colors cursor-pointer"
+                className="p-1.5 hover:bg-red-500/15 rounded-lg text-slate-400 hover:text-red-400 transition-colors cursor-pointer"
                 title="Close"
               >
                 <X className="w-3.5 h-3.5" />
@@ -847,10 +847,10 @@ export const IndustrialCopilot: React.FC<IndustrialCopilotProps> = ({
           </div>
 
           {/* Context Ribbon (Current Selected Schematic Component) */}
-          <div className="px-3.5 py-1.5 bg-slate-50 border-b border-slate-200/80 flex items-center justify-between text-[11px] font-mono">
-            <div className="flex items-center gap-1.5 text-slate-600">
-              <Cpu className="w-3.5 h-3.5 text-sky-600" />
-              <span className="font-semibold text-slate-500">Target Asset:</span>
+          <div className="px-3.5 py-1.5 bg-slate-950/60 border-b border-slate-800 flex items-center justify-between text-[11px] font-mono">
+            <div className="flex items-center gap-1.5 text-slate-300">
+              <Cpu className="w-3.5 h-3.5 text-sky-400" />
+              <span className="font-semibold text-slate-400">Target Asset:</span>
               <button
                 type="button"
                 onClick={(e) => {
@@ -858,13 +858,13 @@ export const IndustrialCopilot: React.FC<IndustrialCopilotProps> = ({
                   e.stopPropagation();
                   if (onSelectComponent) onSelectComponent(selectedComponentId);
                 }}
-                className="text-sky-700 font-bold hover:underline bg-sky-50 px-2 py-0.5 rounded border border-sky-200 cursor-pointer"
+                className="text-sky-300 font-bold hover:underline bg-sky-500/15 px-2 py-0.5 rounded border border-sky-500/30 cursor-pointer"
               >
                 {selectedComponentId}
               </button>
             </div>
-            <div className="flex items-center gap-1 text-[10px] text-slate-500 font-sans">
-              <ShieldCheck className="w-3 h-3 text-emerald-600" />
+            <div className="flex items-center gap-1 text-[10px] text-slate-400 font-sans">
+              <ShieldCheck className="w-3 h-3 text-emerald-400" />
               <span>ASME Sec. I • ISO 10816</span>
             </div>
           </div>
@@ -872,7 +872,7 @@ export const IndustrialCopilot: React.FC<IndustrialCopilotProps> = ({
           {/* Chat Messages Scrollable Area */}
           <div 
             ref={chatScrollRef}
-            className={`flex-1 overflow-y-auto p-4 space-y-4 font-sans bg-slate-50/50 scrollbar-thin scrollbar-thumb-slate-200 scrollbar-track-transparent ${fontConfig.containerClass}`}
+            className={`flex-1 overflow-y-auto p-4 space-y-4 font-sans bg-slate-950/50 scrollbar-thin scrollbar-thumb-slate-700 scrollbar-track-transparent ${fontConfig.containerClass}`}
           >
             {messages.map((msg) => (
               <div 
@@ -880,7 +880,7 @@ export const IndustrialCopilot: React.FC<IndustrialCopilotProps> = ({
                 className={`flex gap-2.5 ${msg.sender === 'user' ? 'justify-end' : 'justify-start'}`}
               >
                 {msg.sender === 'assistant' && (
-                  <div className="shrink-0 w-7 h-7 rounded-lg bg-sky-100 border border-sky-200 flex items-center justify-center text-sky-700 mt-0.5 shadow-2xs">
+                  <div className="shrink-0 w-7 h-7 rounded-lg bg-sky-500/15 border border-sky-500/30 flex items-center justify-center text-sky-400 mt-0.5 shadow-2xs">
                     <Bot className="w-4 h-4" />
                   </div>
                 )}
@@ -892,11 +892,11 @@ export const IndustrialCopilot: React.FC<IndustrialCopilotProps> = ({
                       {msg.tools.map((t, idx) => (
                         <div 
                           key={idx}
-                          className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-emerald-50 border border-emerald-200/80 text-[10px] font-mono text-emerald-800 shadow-2xs"
+                          className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-emerald-500/15 border border-emerald-500/30 text-[10px] font-mono text-emerald-300 shadow-2xs"
                         >
-                          <Terminal className="w-3 h-3 text-emerald-600" />
+                          <Terminal className="w-3 h-3 text-emerald-400" />
                           <span className="font-semibold">Tool: {t.name}</span>
-                          <CheckCircle2 className="w-3 h-3 text-emerald-600 ml-1" />
+                          <CheckCircle2 className="w-3 h-3 text-emerald-400 ml-1" />
                         </div>
                       ))}
                     </div>
@@ -906,8 +906,8 @@ export const IndustrialCopilot: React.FC<IndustrialCopilotProps> = ({
                   <div 
                     className={`p-3.5 rounded-2xl leading-relaxed ${
                       msg.sender === 'user'
-                        ? `bg-gradient-to-r from-sky-600 to-indigo-600 text-white rounded-br-xs shadow-md shadow-sky-600/15 ${fontConfig.userBubble}`
-                        : `bg-white text-slate-800 border border-slate-200/80 rounded-tl-xs shadow-xs ${fontConfig.containerClass}`
+                        ? `bg-gradient-to-r from-sky-600 to-indigo-600 text-white rounded-br-xs shadow-md shadow-sky-600/20 ${fontConfig.userBubble}`
+                        : `bg-slate-800/90 text-slate-200 border border-slate-700/80 rounded-tl-xs shadow-xs ${fontConfig.containerClass}`
                     }`}
                   >
                     {msg.sender === 'user' ? (
@@ -922,32 +922,32 @@ export const IndustrialCopilot: React.FC<IndustrialCopilotProps> = ({
                               h2: ({ children }) => <h2 className={fontConfig.markdownH2}>{children}</h2>,
                               h3: ({ children }) => <h3 className={fontConfig.markdownH3}>{children}</h3>,
                               p: ({ children }) => <p className={fontConfig.markdownP}>{children}</p>,
-                              ul: ({ children }) => <ul className="space-y-1.5 my-2 list-disc pl-4 text-slate-700">{children}</ul>,
-                              ol: ({ children }) => <ol className="space-y-1.5 my-2 list-decimal pl-4 text-slate-700">{children}</ol>,
+                              ul: ({ children }) => <ul className="space-y-1.5 my-2 list-disc pl-4 text-slate-300">{children}</ul>,
+                              ol: ({ children }) => <ol className="space-y-1.5 my-2 list-decimal pl-4 text-slate-300">{children}</ol>,
                               li: ({ children }) => <li className={fontConfig.markdownLi}>{children}</li>,
-                              strong: ({ children }) => <strong className="font-bold text-slate-900">{children}</strong>,
-                              em: ({ children }) => <em className="italic text-slate-600">{children}</em>,
+                              strong: ({ children }) => <strong className="font-bold text-slate-100">{children}</strong>,
+                              em: ({ children }) => <em className="italic text-slate-400">{children}</em>,
                               code: ({ children }) => <code className={fontConfig.markdownCode}>{children}</code>,
-                              blockquote: ({ children }) => <blockquote className="border-l-2 border-sky-500 pl-2.5 py-1 text-slate-600 italic bg-sky-50/50 rounded-r my-2">{children}</blockquote>,
+                              blockquote: ({ children }) => <blockquote className="border-l-2 border-sky-400 pl-2.5 py-1 text-slate-300 italic bg-sky-500/10 rounded-r my-2">{children}</blockquote>,
                               table: ({ children }) => (
-                                <div className="overflow-x-auto my-3 rounded-xl border border-slate-200/90 shadow-2xs bg-white">
+                                <div className="overflow-x-auto my-3 rounded-xl border border-slate-700 shadow-2xs bg-slate-900">
                                   <table className="w-full text-left border-collapse font-sans text-xs">{children}</table>
                                 </div>
                               ),
                               thead: ({ children }) => (
-                                <thead className="bg-slate-100/90 border-b border-slate-200 text-slate-800 font-semibold uppercase tracking-wider font-mono">{children}</thead>
+                                <thead className="bg-slate-800 border-b border-slate-700 text-slate-200 font-semibold uppercase tracking-wider font-mono">{children}</thead>
                               ),
                               tbody: ({ children }) => (
-                                <tbody className="divide-y divide-slate-100 bg-white font-sans">{children}</tbody>
+                                <tbody className="divide-y divide-slate-800 bg-slate-900 font-sans">{children}</tbody>
                               ),
                               tr: ({ children }) => (
-                                <tr className="hover:bg-sky-50/40 transition-colors">{children}</tr>
+                                <tr className="hover:bg-sky-500/10 transition-colors">{children}</tr>
                               ),
                               th: ({ children }) => (
-                                <th className={`font-bold border-r border-slate-200/60 last:border-r-0 whitespace-nowrap text-slate-700 ${fontConfig.tableTh}`}>{children}</th>
+                                <th className={`font-bold border-r border-slate-700/80 last:border-r-0 whitespace-nowrap text-slate-200 ${fontConfig.tableTh}`}>{children}</th>
                               ),
                               td: ({ children }) => (
-                                <td className={`border-r border-slate-100 last:border-r-0 text-slate-700 ${fontConfig.tableTd}`}>{children}</td>
+                                <td className={`border-r border-slate-800 last:border-r-0 text-slate-300 ${fontConfig.tableTd}`}>{children}</td>
                               ),
                               a: ({ href, children }) => {
                                 const rawHref = href || '';
@@ -1027,16 +1027,16 @@ export const IndustrialCopilot: React.FC<IndustrialCopilotProps> = ({
                         <button
                           key={actIdx}
                           onClick={() => handleSendMessage(act)}
-                          className="px-2.5 py-1 rounded-lg text-[10.5px] font-medium bg-white hover:bg-sky-50 text-sky-700 hover:text-sky-900 border border-slate-200 hover:border-sky-300 shadow-2xs transition-all flex items-center gap-1 cursor-pointer"
+                          className="px-2.5 py-1 rounded-lg text-[10.5px] font-medium bg-slate-800 hover:bg-sky-500/20 text-sky-300 hover:text-sky-200 border border-slate-700 hover:border-sky-500/40 shadow-2xs transition-all flex items-center gap-1 cursor-pointer"
                         >
-                          <Sparkles className="w-2.5 h-2.5 text-sky-500" />
+                          <Sparkles className="w-2.5 h-2.5 text-sky-400" />
                           <span>{act}</span>
                         </button>
                       ))}
                     </div>
                   )}
 
-                  <span className={`text-[9.5px] font-mono text-slate-400 px-1 block ${msg.sender === 'user' ? 'text-right' : 'text-left'}`}>
+                  <span className={`text-[9.5px] font-mono text-slate-500 px-1 block ${msg.sender === 'user' ? 'text-right' : 'text-left'}`}>
                     {msg.timestamp}
                   </span>
                 </div>
@@ -1046,18 +1046,18 @@ export const IndustrialCopilot: React.FC<IndustrialCopilotProps> = ({
             {/* Active Tool / Thinking Indicator */}
             {isThinking && (
               <div className="flex gap-2.5 justify-start animate-fade-in">
-                <div className="shrink-0 w-7 h-7 rounded-lg bg-sky-100 border border-sky-200 flex items-center justify-center text-sky-700 mt-0.5 shadow-2xs">
+                <div className="shrink-0 w-7 h-7 rounded-lg bg-sky-500/15 border border-sky-500/30 flex items-center justify-center text-sky-400 mt-0.5 shadow-2xs">
                   <Bot className="w-4 h-4 animate-bounce" />
                 </div>
-                <div className="p-3 rounded-2xl bg-white border border-slate-200 text-slate-700 rounded-tl-xs space-y-1.5 max-w-[85%] shadow-xs">
+                <div className="p-3 rounded-2xl bg-slate-800 border border-slate-700 text-slate-200 rounded-tl-xs space-y-1.5 max-w-[85%] shadow-xs">
                   {activeTool ? (
-                    <div className="flex items-center gap-2 text-[11px] font-mono text-sky-700">
-                      <Terminal className="w-3.5 h-3.5 animate-spin text-sky-600" />
+                    <div className="flex items-center gap-2 text-[11px] font-mono text-sky-300">
+                      <Terminal className="w-3.5 h-3.5 animate-spin text-sky-400" />
                       <span className="font-semibold">{activeTool}</span>
                     </div>
                   ) : (
-                    <div className="flex items-center gap-1.5 text-slate-500 text-xs">
-                      <span className="w-2 h-2 rounded-full bg-sky-500 animate-ping" />
+                    <div className="flex items-center gap-1.5 text-slate-300 text-xs">
+                      <span className="w-2 h-2 rounded-full bg-sky-400 animate-ping" />
                       <span>Analyzing SCADA telemetry & safety limits...</span>
                     </div>
                   )}
@@ -1067,13 +1067,13 @@ export const IndustrialCopilot: React.FC<IndustrialCopilotProps> = ({
           </div>
 
           {/* Quick Starter Chips */}
-          <div className="px-3.5 py-2 border-t border-slate-150 bg-slate-50/70 overflow-x-auto flex gap-1.5 no-scrollbar">
+          <div className="px-3.5 py-2 border-t border-slate-800 bg-slate-900/80 overflow-x-auto flex gap-1.5 no-scrollbar">
             {STARTER_PROMPTS.map((item, idx) => (
               <button
                 key={idx}
                 onClick={() => handleSendMessage(item.prompt)}
                 disabled={isThinking}
-                className={`shrink-0 px-2.5 py-1 rounded-lg bg-white hover:bg-sky-50 text-slate-700 hover:text-sky-700 border border-slate-200 hover:border-sky-300 shadow-2xs transition-all font-medium disabled:opacity-50 cursor-pointer ${fontConfig.starterClass}`}
+                className={`shrink-0 px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-sky-500/20 text-slate-300 hover:text-sky-300 border border-slate-700 hover:border-sky-500/40 shadow-2xs transition-all font-medium disabled:opacity-50 cursor-pointer ${fontConfig.starterClass}`}
               >
                 {item.label}
               </button>
@@ -1081,8 +1081,8 @@ export const IndustrialCopilot: React.FC<IndustrialCopilotProps> = ({
           </div>
 
           {/* Input Box Footer */}
-          <div className="p-3 bg-white border-t border-slate-200 rounded-b-2xl">
-            <div className="relative flex items-end gap-2 bg-slate-50 border border-slate-200 rounded-xl p-2 focus-within:border-sky-500 focus-within:bg-white focus-within:ring-2 focus-within:ring-sky-500/10 transition-all shadow-inner">
+          <div className="p-3 bg-slate-900 border-t border-slate-800 rounded-b-2xl">
+            <div className="relative flex items-end gap-2 bg-slate-950 border border-slate-700 rounded-xl p-2 focus-within:border-sky-500 focus-within:bg-slate-950 focus-within:ring-2 focus-within:ring-sky-500/20 transition-all shadow-inner">
               <textarea
                 ref={inputRef}
                 value={inputMessage}
@@ -1091,7 +1091,7 @@ export const IndustrialCopilot: React.FC<IndustrialCopilotProps> = ({
                 placeholder="Ask NextOps Copilot about Unit 1 telemetry, vibration, steam temperatures..."
                 rows={1}
                 disabled={isThinking}
-                className={`w-full bg-transparent text-slate-800 placeholder:text-slate-400 focus:outline-none resize-none max-h-24 py-1 px-1 font-sans ${fontConfig.inputClass}`}
+                className={`w-full bg-transparent text-slate-100 placeholder:text-slate-500 focus:outline-none resize-none max-h-24 py-1 px-1 font-sans ${fontConfig.inputClass}`}
               />
               <button
                 onClick={() => handleSendMessage()}

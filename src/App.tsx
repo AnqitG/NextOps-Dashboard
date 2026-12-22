@@ -166,7 +166,7 @@ export function App() {
           !isLoggedIn
             ? <Navigate to="/login" replace />
             : (
-              <div className="h-screen w-screen overflow-hidden bg-slate-50 text-slate-900 font-sans flex flex-col antialiased selection:bg-sky-500 selection:text-white">
+              <div className="h-screen w-screen overflow-hidden bg-slate-950 text-slate-100 font-sans flex flex-col antialiased selection:bg-sky-500 selection:text-white">
                 {/* Top Header Navigation with Share Link, Polling Sync & Controls */}
                 <TopBar
                   onLogout={handleLogout}
@@ -182,71 +182,71 @@ export function App() {
                 />
 
                 {/* Executive SCADA KPI Ribbon (4 High-Density Industrial Cards) */}
-                <div className="shrink-0 bg-white border-b border-slate-200 px-4 py-2 grid grid-cols-2 md:grid-cols-4 gap-2.5 shadow-2xs z-20">
+                <div className="shrink-0 bg-slate-900/95 border-b border-slate-800 px-4 py-2 grid grid-cols-2 md:grid-cols-4 gap-2.5 shadow-lg z-20">
                   
                   {/* KPI 1: Net Generation */}
-                  <div className="flex items-center gap-2.5 p-1.5 rounded-xl bg-slate-50 border border-slate-200/80">
+                  <div className="flex items-center gap-2.5 p-1.5 rounded-xl bg-slate-800/70 border border-slate-700/80">
                     <div className="p-2 rounded-lg bg-emerald-500 text-white shadow-2xs">
                       <Zap className="w-4 h-4" />
                     </div>
                     <div className="min-w-0">
                       <div className="flex items-center gap-1.5">
-                        <span className="text-[10px] font-mono uppercase text-slate-500 font-bold">
+                        <span className="text-[10px] font-mono uppercase text-slate-400 font-bold">
                           Net Generation
                         </span>
-                        <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
+                        <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
                       </div>
                       <div className="flex items-baseline gap-1.5">
-                        <span className="text-sm font-black font-mono text-slate-900">{genPower}</span>
-                        <span className="text-[9.5px] font-mono text-emerald-600 font-bold">100% Base Load</span>
+                        <span className="text-sm font-black font-mono text-slate-100">{genPower}</span>
+                        <span className="text-[9.5px] font-mono text-emerald-400 font-bold">100% Base Load</span>
                       </div>
                     </div>
                   </div>
 
                   {/* KPI 2: Supercritical Steam */}
-                  <div className="flex items-center gap-2.5 p-1.5 rounded-xl bg-slate-50 border border-slate-200/80">
+                  <div className="flex items-center gap-2.5 p-1.5 rounded-xl bg-slate-800/70 border border-slate-700/80">
                     <div className="p-2 rounded-lg bg-sky-600 text-white shadow-2xs">
                       <Flame className="w-4 h-4" />
                     </div>
                     <div className="min-w-0">
-                      <span className="text-[10px] font-mono uppercase text-slate-500 font-bold block">
+                      <span className="text-[10px] font-mono uppercase text-slate-400 font-bold block">
                         Main Steam Header
                       </span>
                       <div className="flex items-baseline gap-1.5">
-                        <span className="text-sm font-black font-mono text-slate-900">{steamTemp}</span>
-                        <span className="text-[9.5px] font-mono text-sky-700 font-bold">&bull; {steamPressure}</span>
+                        <span className="text-sm font-black font-mono text-slate-100">{steamTemp}</span>
+                        <span className="text-[9.5px] font-mono text-sky-400 font-bold">&bull; {steamPressure}</span>
                       </div>
                     </div>
                   </div>
 
                   {/* KPI 3: Thermal Cycle Efficiency */}
-                  <div className="flex items-center gap-2.5 p-1.5 rounded-xl bg-slate-50 border border-slate-200/80">
+                  <div className="flex items-center gap-2.5 p-1.5 rounded-xl bg-slate-800/70 border border-slate-700/80">
                     <div className="p-2 rounded-lg bg-amber-500 text-white shadow-2xs">
                       <TrendingUp className="w-4 h-4" />
                     </div>
                     <div className="min-w-0">
-                      <span className="text-[10px] font-mono uppercase text-slate-500 font-bold block">
+                      <span className="text-[10px] font-mono uppercase text-slate-400 font-bold block">
                         Cycle Efficiency
                       </span>
                       <div className="flex items-baseline gap-1.5">
-                        <span className="text-sm font-black font-mono text-slate-900">41.8%</span>
-                        <span className="text-[9.5px] font-mono text-amber-700 font-bold">&bull; 8,140 kJ/kWh</span>
+                        <span className="text-sm font-black font-mono text-slate-100">41.8%</span>
+                        <span className="text-[9.5px] font-mono text-amber-400 font-bold">&bull; 8,140 kJ/kWh</span>
                       </div>
                     </div>
                   </div>
 
                   {/* KPI 4: Unit Health & Stability */}
-                  <div className="flex items-center gap-2.5 p-1.5 rounded-xl bg-slate-50 border border-slate-200/80">
+                  <div className="flex items-center gap-2.5 p-1.5 rounded-xl bg-slate-800/70 border border-slate-700/80">
                     <div className="p-2 rounded-lg bg-indigo-600 text-white shadow-2xs">
                       <ShieldCheck className="w-4 h-4" />
                     </div>
                     <div className="min-w-0">
-                      <span className="text-[10px] font-mono uppercase text-slate-500 font-bold block">
+                      <span className="text-[10px] font-mono uppercase text-slate-400 font-bold block">
                         Unit Health & Grid Sync
                       </span>
                       <div className="flex items-baseline gap-1.5">
-                        <span className="text-sm font-black font-mono text-slate-900">99.8%</span>
-                        <span className="text-[9.5px] font-mono text-indigo-700 font-bold">&bull; 50.00 Hz Sync</span>
+                        <span className="text-sm font-black font-mono text-slate-100">99.8%</span>
+                        <span className="text-[9.5px] font-mono text-indigo-400 font-bold">&bull; 50.00 Hz Sync</span>
                       </div>
                     </div>
                   </div>

@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import { BrandLogo } from './BrandLogo';
 
 interface RefineryLoadingScreenProps {
   onComplete: () => void;
@@ -51,13 +52,13 @@ export const RefineryLoadingScreen: React.FC<RefineryLoadingScreenProps> = ({ on
   }, [onComplete]);
 
   return (
-    <div className="min-h-screen w-full bg-slate-50 flex flex-col items-center justify-center p-4 sm:p-6 font-sans text-slate-900 selection:bg-sky-500 selection:text-white relative">
+    <div className="min-h-screen w-full bg-slate-950 flex flex-col items-center justify-center p-4 sm:p-6 font-sans text-slate-100 selection:bg-sky-500 selection:text-white relative">
       
       {/* Background industrial grid accent */}
       <div 
-        className="absolute inset-0 opacity-[0.03] pointer-events-none"
+        className="absolute inset-0 opacity-[0.06] pointer-events-none"
         style={{
-          backgroundImage: 'radial-gradient(circle at center, #0284c7 1.5px, transparent 1.5px)',
+          backgroundImage: 'radial-gradient(circle at center, #38bdf8 1.5px, transparent 1.5px)',
           backgroundSize: '24px 24px'
         }}
       />
@@ -66,47 +67,43 @@ export const RefineryLoadingScreen: React.FC<RefineryLoadingScreenProps> = ({ on
         
         {/* 1. OUTSIDE THE BOX: Refined Logo & Tagline */}
         <div className="text-center mb-6 flex flex-col items-center">
-          <img 
-            src="/logo.png" 
-            alt="NextOps Industrial" 
-            className="w-52 sm:w-60 h-auto object-contain mb-3 animate-pulse"
-          />
-          <h1 className="text-base sm:text-lg font-bold text-slate-800 max-w-md text-center leading-snug tracking-tight">
+          <BrandLogo size="lg" className="mb-4 animate-pulse" />
+          <h1 className="text-base sm:text-lg font-bold text-slate-100 max-w-md text-center leading-snug tracking-tight">
             Thermal Power Plant Monitoring with AI
           </h1>
-          <p className="text-xs sm:text-[13px] font-mono font-medium text-slate-500 max-w-sm text-center leading-normal mt-1.5">
+          <p className="text-xs sm:text-[13px] font-mono font-medium text-slate-400 max-w-sm text-center leading-normal mt-1.5">
             Synchronizing plant telemetry mesh &amp; real-time instrumentation...
           </p>
         </div>
 
         {/* 2. THE LOADING CARD */}
-        <div className="w-full max-w-md bg-white rounded-2xl border border-slate-200/90 shadow-xl shadow-slate-200/60 p-7 sm:p-8">
+        <div className="w-full max-w-md bg-slate-900 rounded-2xl border border-slate-800 shadow-2xl shadow-black/50 p-7 sm:p-8">
           
           <div className="flex items-center justify-between mb-4">
-            <span className="text-xs font-bold text-slate-800 tracking-tight">
+            <span className="text-xs font-bold text-slate-100 tracking-tight">
               Plant System Boot
             </span>
-            <span className="text-xs font-mono font-bold text-sky-600 bg-sky-50 px-2 py-0.5 rounded-lg border border-sky-200">
+            <span className="text-xs font-mono font-bold text-sky-300 bg-sky-500/15 px-2 py-0.5 rounded-lg border border-sky-500/30">
               {Math.round(progress)}%
             </span>
           </div>
 
           {/* Minimal Progress Bar */}
           <div className="w-full mb-4">
-            <div className="h-2 w-full bg-slate-100 rounded-full overflow-hidden border border-slate-200/60 p-0.5">
+            <div className="h-2 w-full bg-slate-800 rounded-full overflow-hidden border border-slate-700/80 p-0.5">
               <div 
-                className="h-full bg-gradient-to-r from-sky-500 via-sky-600 to-indigo-600 rounded-full transition-all duration-75 ease-out shadow-xs"
+                className="h-full bg-gradient-to-r from-sky-500 via-sky-400 to-indigo-500 rounded-full transition-all duration-75 ease-out shadow-xs"
                 style={{ width: `${Math.round(progress)}%` }}
               />
             </div>
           </div>
 
           {/* Status text */}
-          <div className="flex items-center justify-between text-xs font-mono text-slate-500">
+          <div className="flex items-center justify-between text-xs font-mono text-slate-400">
             <span className="truncate pr-2">{stepLabel}</span>
             <button
               onClick={onComplete}
-              className="text-[11px] font-mono text-slate-400 hover:text-slate-700 underline transition-colors cursor-pointer shrink-0 ml-2"
+              className="text-[11px] font-mono text-slate-400 hover:text-slate-200 underline transition-colors cursor-pointer shrink-0 ml-2"
             >
               Skip
             </button>
@@ -115,19 +112,19 @@ export const RefineryLoadingScreen: React.FC<RefineryLoadingScreenProps> = ({ on
         </div>
 
         {/* 3. OUTSIDE THE BOX: Clean Footer Branding */}
-        <div className="mt-8 text-center flex flex-col items-center gap-2 text-[11px] text-slate-500">
+        <div className="mt-8 text-center flex flex-col items-center gap-2 text-[11px] text-slate-400">
           <a
-            href="https://devopsinsiders.com"
+            href="https://github.com/AnqitG"
             target="_blank"
             rel="noopener noreferrer"
-            className="flex items-center gap-1 hover:text-sky-600 transition-colors cursor-pointer group"
-            title="Visit DevOps Insiders (devopsinsiders.com)"
+            className="flex items-center gap-1 hover:text-sky-400 transition-colors cursor-pointer group"
+            title="Anqit Gupta"
           >
-            <span className="font-sans font-medium text-slate-500">Made with</span>
+            <span className="font-sans font-medium text-slate-400">Made with</span>
             <span className="text-red-500 text-[12px] leading-none animate-pulse">❤️</span>
-            <span className="font-sans font-medium text-slate-500">at</span>
-            <span className="font-bold text-slate-800 group-hover:text-sky-600 underline-offset-2 hover:underline transition-colors">
-              DevOps Insiders
+            <span className="font-sans font-medium text-slate-400">by</span>
+            <span className="font-bold text-slate-100 group-hover:text-sky-400 underline-offset-2 hover:underline transition-colors">
+              Anqit Gupta
             </span>
           </a>
         </div>
