@@ -1,0 +1,61 @@
+trigger: none
+
+pool:
+  vmImage: ubuntu-latest
+
+stages: 
+- stage: 'install_dependencies_and_publish_artifacts'
+  displayName: Install Dependencies and Build Artifacts
+  jobs:
+  - job: 'install_dependencies'
+    displayName: InstalL Dependencies
+    steps:
+    - task: Npm@1
+      displayName: Install NPM
+      inputs:
+        command: 'install'
+        workingDir: '$(Build.SourcesDirectory)'
+    - task: Npm@1
+      displayName: npm run build
+      inputs:
+        command: 'custom'
+        workingDir: '$(Build.SourcesDirectory)'
+        customCommand: 'run build'
+  - job: 'publish_artifacts'
+    displayName: publish artifact
+    steps:
+    - task: PublishBuildArtifacts@1
+      displayName: publish artifact
+      inputs:
+        PathtoPublish: '$(Build.SourcesDirectory)/dist'
+        ArtifactName: 'FrontEnd_Artifact'
+        publishLocation: 'Container'
+- stage: 'deployment_of_the_artifact'
+  displayName: artifact deployment
+  jobs:
+  - job: 'download_artifact'
+    displayName: download and deploy artifact
+    steps:
+    - task: DownloadBuildArtifacts@1
+      displayName: download artifact
+      inputs:
+        buildType: 'current'
+        downloadType: 'single'
+        artifactName: 'FrontEnd_Artifact'
+        downloadPath: '$(System.ArtifactsDirectory)'
+        cleanDestinationFolder: true
+    - task: CopyFilesOverSSH@0
+      displayName: Copy files to temporary dis folder
+      inputs:
+        sshEndpoint: 'AnkitSSH'
+        sourceFolder: '$(System.ArtifactsDirectory)/FrontEnd_Artifact'
+        contents: '**'
+        targetFolder: '/tmp/app_dist'
+        readyTimeout: '20000'
+    - task: SSH@0
+      displayName: Copy files from temprary dist to html
+      inputs:
+        sshEndpoint: 'AnkitSSH'
+        runOptions: 'inline'
+        inline: 'sudo cp -r /tmp/app_dist/* /var/www/html/'
+        readyTimeout: '20000'
